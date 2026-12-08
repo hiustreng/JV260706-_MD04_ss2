@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Order Service" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="vn.practice.order.OrderServiceApplication" />
+    <module name="order-service" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
